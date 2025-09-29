@@ -1,35 +1,67 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+
 import './App.css'
 
-function App() {
-  const [count, setCount] = useState(0)
 
-  return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+const list =[
+    {
+        title: 'React',
+        url:'https://reactjs.org/',
+        author:' jordan',
+        num_comments: 3,
+        points:4,
+        objectId:0,
+    },
+    {
+        title: 'Redux',
+        url:'https://reduxjs.org/',
+        author:' jordan',
+        num_comments: 3,
+        points:5,
+        objectId:1,
+    }
+]
+
+function App() {
+
+
+    return (
+        <>
+
+        <div>
+            <h1> my hacker stories</h1>
+            <label htmlFor=" search"> Search:</label>
+            <input id=" search" type="text" placeholder="Search" />
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    {/*        <h1> {welcome.title}</h1>*/}
+    {/*        <label htmlFor=" search"> Search:</label>*/}
+    {/*        <input id="search" type="text"  />*/}
+    {/*        const exponentialNumbers= numbers.map(function(number)){*/}
+    {/*            return number*number;*/}
+    {/*    };*/}
+    {/*console.log(exponentialNumbers);*/}
+
+        </>
+    )
 }
 
 export default App
